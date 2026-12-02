@@ -51,3 +51,6 @@ Repositório dedicado aos meus estudos, experimentos e scripts desenvolvidos dur
    Bash
 
   jupyter notebook
+
+6. Imagem:<img width="1710" height="1364" alt="Captura de tela de 2026-12-02 20-37-25" src="https://github.com/user-attachments/assets/fc9a9839-9091-475e-a106-e3de9ee37f95" />
+
