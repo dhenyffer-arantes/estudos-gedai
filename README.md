@@ -29,3 +29,25 @@ Repositório dedicado aos meus estudos, experimentos e scripts desenvolvidos dur
 1. **Clone este repositório:**
    ```bash
    git clone [https://github.com/dhenyffer-arantes/estudos-gedai.git](https://github.com/dhenyffer-arantes/estudos-gedai.git)
+   
+2. Acesse a pasta do projeto:
+   cd estudos-gedai
+
+3. Crie e ative um ambiente virtual (opcional, mas recomendado):
+   Bash
+
+  python -m venv venv
+  # No Windows:
+  venv\Scripts\activate
+  # No Linux/Mac:
+  source venv/bin/activate
+
+4. Instale as dependências:
+   Bash
+
+  pip install jupyter pandas
+
+5. Inicie o Jupyter Notebook:
+   Bash
+
+  jupyter notebook
